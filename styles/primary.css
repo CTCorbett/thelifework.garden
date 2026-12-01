@@ -14,7 +14,7 @@
 
 body {
 	background: #000;
-	color: #B28150; 2rem;
+	color: #BF9460; 2rem;
 	font-family: "Libre Franklin", sans-serif;
 	font-size: 16px;
 	padding: 2rem;
@@ -30,7 +30,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 h1 {
-	letter-spacing: -.038rem;
+	letter-spacing: -.15rem;
 	font-size: 4rem;
 }
 
@@ -39,6 +39,7 @@ em {
 }
 
 small {
+	color: #80624F;
 	display: block;
 	font-style: italic;
 }
